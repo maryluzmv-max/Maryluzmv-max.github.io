@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260409122542E4YUWN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604091225423VIQ3N</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Situación de aprendizaje _ Instalaciones de Radiocomunicaciones</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Diseño de una Antena de Radiocomunicaciones</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María Luz Meré Villaverde</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje en la que el alumnado diseñará una antena de radiocomunicaciones para el módulo Instalaciones de Radiocomunicaciones de primero del ciclo de GM de Instalaciones de telecomunicaciones.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775730147396</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr1-cxxnoamqd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Diseño de una antena de radiocomunicaciones</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diseño de una antena de radiocomunicaciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diseño de una antena de radiocomunicaciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Diseño de una antena de radiocomunicaciones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr1-cxxnoamqd</odePageId>
+      <odeBlockId>block-1775721360157-qf9ahn7ir</odeBlockId>
+      <blockName>Descripción de la Situación de Aprendizaje</blockName>
+      <iconName>listen</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr1-cxxnoamqd</odePageId>
+          <odeBlockId>block-1775721360157-qf9ahn7ir</odeBlockId>
+          <odeIdeviceId>idevice-1775721360155-bp3bjm5jk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><em><strong>Etapa educativa y nivel:<br /></strong></em><br />Ciclo Formativo de Grado Medio – Instalaciones de Telecomunicaciones (1º curso)<br /><br /><em><strong>Módulos implicados:<br /></strong></em><br />- Instalaciones de radiocomunicaciones <br />- Electrónica aplicada <br />- Formación y orientación laboral (transversal)<br /> <br /><em><strong>Agrupamientos y organización espacial:</strong></em><br /><br />- Individual: búsqueda de información <br />- Parejas: diseño inicial <br />- Grupos de 3-4 alumnos: desarrollo del proyecto <br />- Espacios: aula TIC + taller </pre>
+<pre><em><strong>Temporalización:<br /></strong></em><br />Duración total: 8 sesiones (55 min) <br />Sesiones:<br />- Presentación del reto (1 sesión) <br />- Investigación sobre antenas (2 sesiones) <br />- Diseño de la antena (2 sesiones) <br />- Creación de productos digitales (2 sesiones) <br />- Exposición y evaluación (1 sesión) </pre>
+<pre><em><strong>Productos finales del alumnado:</strong></em><br /><br />- Infografía interactiva sobre el diseño de la antena (tipos, funcionamiento, parámetros como ganancia, frecuencia…) <br />- Video sobre el diseño y/o alguno de los aparatos de medida a utilizar<br />- Presentación explicativa del diseño y simulación (si procede) <br />Otros productos: <br />- Boceto técnico de la antena <br />- Memoria breve del proyecto <br /><br /><em><strong>Herramientas tecnológicas:</strong></em><br /><br />- Canva / Genially → infografías <br />- Software de simulación (ej: 4NEC2, MMANA-GAL o similares)<br />- Teléfono móvil(video) <br />- eXeLearning → documentación <br />- Teams<br /><br /><em><strong>Recursos complementarios:</strong></em><br /><br />- Canales técnicos de YouTube (electrónica y radiofrecuencia) <br />- Documentación técnica sobre antenas <br />- Apuntes del módulo</pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775721360155-bp3bjm5jk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><em><strong>Etapa educativa y nivel:<br /></strong></em><br />Ciclo Formativo de Grado Medio – Instalaciones de Telecomunicaciones (1º curso)<br /><br /><em><strong>Módulos implicados:<br /></strong></em><br />- Instalaciones de radiocomunicaciones <br />- Electrónica aplicada <br />- Formación y orientación laboral (transversal)<br /> <br /><em><strong>Agrupamientos y organización espacial:</strong></em><br /><br />- Individual: búsqueda de información <br />- Parejas: diseño inicial <br />- Grupos de 3-4 alumnos: desarrollo del proyecto <br />- Espacios: aula TIC + taller </pre>\n<pre><em><strong>Temporalización:<br /></strong></em><br />Duración total: 8 sesiones (55 min) <br />Sesiones:<br />- Presentación del reto (1 sesión) <br />- Investigación sobre antenas (2 sesiones) <br />- Diseño de la antena (2 sesiones) <br />- Creación de productos digitales (2 sesiones) <br />- Exposición y evaluación (1 sesión) </pre>\n<pre><em><strong>Productos finales del alumnado:</strong></em><br /><br />- Infografía interactiva sobre el diseño de la antena (tipos, funcionamiento, parámetros como ganancia, frecuencia…) <br />- Video sobre el diseño y/o alguno de los aparatos de medida a utilizar<br />- Presentación explicativa del diseño y simulación (si procede) <br />Otros productos: <br />- Boceto técnico de la antena <br />- Memoria breve del proyecto <br /><br /><em><strong>Herramientas tecnológicas:</strong></em><br /><br />- Canva / Genially → infografías <br />- Software de simulación (ej: 4NEC2, MMANA-GAL o similares)<br />- Teléfono móvil(video) <br />- eXeLearning → documentación <br />- Teams<br /><br /><em><strong>Recursos complementarios:</strong></em><br /><br />- Canales técnicos de YouTube (electrónica y radiofrecuencia) <br />- Documentación técnica sobre antenas <br />- Apuntes del módulo</pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr8-rnrxgfho6</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr8-rnrxgfho6</odePageId>
+      <odeBlockId>block-1775721106390-hpqp8d3yv</odeBlockId>
+      <blockName></blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr8-rnrxgfho6</odePageId>
+          <odeBlockId>block-1775721106390-hpqp8d3yv</odeBlockId>
+          <odeIdeviceId>idevice-1775721106388-8sywzf1q0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><em><strong>Justificación:</strong></em><br /><br />El diseño de antenas es una competencia clave en telecomunicaciones. <br />Esta situación de aprendizaje(SdA) acerca al alumnado a un contexto profesional real, donde deben diseñar,<br />analizar y explicar una solución técnica.<br /><br /><em><strong>Impacto esperado:</strong></em><br /><br />- Comprensión del funcionamiento de sistemas de radiocomunicación <br />- Desarrollo de habilidades técnicas y digitales <br />- Mejora del trabajo en equipo <br />- Aplicación práctica del aprendizaje<br /><br /><em><strong>Relación con los ODS:<br /><img src="{{context_path}}/content/resources/OIP.webp" title="ODS" width="474" height="251" alt="Poster ODS" /></strong></em><br /><br />ODS 4: Educación de calidad <br />ODS 9: Industria, innovación e infraestructura<br /><br /><em><strong>Retos del siglo XXI:</strong></em><br /><br />- Alfabetización digital <br />- Pensamiento crítico <br />- Resolución de problemas técnicos <br />- Innovación tecnológica </pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775721106388-8sywzf1q0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><em><strong>Justificación:</strong></em><br /><br />El diseño de antenas es una competencia clave en telecomunicaciones. <br />Esta situación de aprendizaje(SdA) acerca al alumnado a un contexto profesional real, donde deben diseñar,<br />analizar y explicar una solución técnica.<br /><br /><em><strong>Impacto esperado:</strong></em><br /><br />- Comprensión del funcionamiento de sistemas de radiocomunicación <br />- Desarrollo de habilidades técnicas y digitales <br />- Mejora del trabajo en equipo <br />- Aplicación práctica del aprendizaje<br /><br /><em><strong>Relación con los ODS:<br /><img src=\"{{context_path}}/content/resources/OIP.webp\" title=\"ODS\" width=\"474\" height=\"251\" alt=\"Poster ODS\" /></strong></em><br /><br />ODS 4: Educación de calidad <br />ODS 9: Industria, innovación e infraestructura<br /><br /><em><strong>Retos del siglo XXI:</strong></em><br /><br />- Alfabetización digital <br />- Pensamiento crítico <br />- Resolución de problemas técnicos <br />- Innovación tecnológica </pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr8-v39ysj645</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr8-v39ysj645</odePageId>
+      <odeBlockId>block-1775722481638-c50ivhr2b</odeBlockId>
+      <blockName></blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr8-v39ysj645</odePageId>
+          <odeBlockId>block-1775722481638-c50ivhr2b</odeBlockId>
+          <odeIdeviceId>idevice-1775722481636-6f9fpdoq4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><em><strong>Competencias clave:</strong></em><br /><br />- Competencia digital <br />- Competencia STEM <br />- Competencia en comunicación lingüística <br />- Competencia personal y social <br /><br /><em><strong>Competencias específicas:</strong></em><br /><br />- Analizar el funcionamiento de antenas <br />- Diseñar sistemas básicos de radiocomunicación <br />- Interpretar parámetros técnicos (frecuencia, ganancia, polarización) <br />- Documentar procesos técnicos <br /><br /><em><strong>Saberes básicos:</strong></em><br /><br />- Tipos de antenas (dipolo, Yagi, parabólica…) <br />- Parámetros de antenas <br />- Propagación de ondas <br />- Elementos de radiocomunicación <br />- Software de simulación <br />- Aparatos de medida<br /><br /><em><strong>Criterios de evaluación:</strong></em><br /><br />- Diseña correctamente una antena básica <br />- Interpreta parámetros técnicos <br />- Usa herramientas digitales adecuadamente <br />- Explica el funcionamiento de la antena<br />- Utiliza correctamente aparatos de medida </pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775722481636-6f9fpdoq4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><em><strong>Competencias clave:</strong></em><br /><br />- Competencia digital <br />- Competencia STEM <br />- Competencia en comunicación lingüística <br />- Competencia personal y social <br /><br /><em><strong>Competencias específicas:</strong></em><br /><br />- Analizar el funcionamiento de antenas <br />- Diseñar sistemas básicos de radiocomunicación <br />- Interpretar parámetros técnicos (frecuencia, ganancia, polarización) <br />- Documentar procesos técnicos <br /><br /><em><strong>Saberes básicos:</strong></em><br /><br />- Tipos de antenas (dipolo, Yagi, parabólica…) <br />- Parámetros de antenas <br />- Propagación de ondas <br />- Elementos de radiocomunicación <br />- Software de simulación <br />- Aparatos de medida<br /><br /><em><strong>Criterios de evaluación:</strong></em><br /><br />- Diseña correctamente una antena básica <br />- Interpreta parámetros técnicos <br />- Usa herramientas digitales adecuadamente <br />- Explica el funcionamiento de la antena<br />- Utiliza correctamente aparatos de medida </pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr9-t2w8tiarb</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr9-t2w8tiarb</odePageId>
+      <odeBlockId>block-1775722815708-4b55x3pah</odeBlockId>
+      <blockName></blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr9-t2w8tiarb</odePageId>
+          <odeBlockId>block-1775722815708-4b55x3pah</odeBlockId>
+          <odeIdeviceId>idevice-1775722815707-bmbn9t924</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><em><strong>Aprendizaje Basado en Proyectos (ABP):</strong></em><br /><br />El alumnado desarrolla un proyecto completo: diseño de una antena.<br /><br /><em><strong>Aprendizaje cooperativo:</strong></em><br /><br />Roles dentro del grupo (coordinador, técnico, documentalista…) <br /><br /><br /><em><strong>Flipped Classroom:</strong></em><br /><br />Visualización previa de vídeos sobre antenas </pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775722815707-bmbn9t924","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><em><strong>Aprendizaje Basado en Proyectos (ABP):</strong></em><br /><br />El alumnado desarrolla un proyecto completo: diseño de una antena.<br /><br /><em><strong>Aprendizaje cooperativo:</strong></em><br /><br />Roles dentro del grupo (coordinador, técnico, documentalista…) <br /><br /><br /><em><strong>Flipped Classroom:</strong></em><br /><br />Visualización previa de vídeos sobre antenas </pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr9-eud9xlnpr</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr9-eud9xlnpr</odePageId>
+      <odeBlockId>block-1775723060395-wqtj49ly9</odeBlockId>
+      <blockName></blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr9-eud9xlnpr</odePageId>
+          <odeBlockId>block-1775723060395-wqtj49ly9</odeBlockId>
+          <odeIdeviceId>idevice-1775723060393-fx2i14aep</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre><em><strong>- PLEI</strong></em>: Plan de Lectura, Escritura e Investigación. Este programa se centra en la mejora de las <br />habilidades de lectura y comprensión de textos, la expresión escrita y oral, y el uso de la lectura <br />y la escritura como momentos de disfrute, cosa que se espera conseguir mediante la lectura de <br />documentación técnica, necesaria para el buen desarrollo de la situación de aprendizaje.<br /><br /><br /><em><strong>- PAD: </strong></em>Plan de Actuación Digital que guía a los centros en su transformación digital. <br />Este plan define líneas de actuación realistas y consensuadas para mejorar la calidad de enseñanza y <br />fomentar herramientas digitales que se ajusten a diferentes metodologías didácticas. <br />En el contexto de la atención a la diversidad, el PAD puede referirse a un Plan de Atención a la <br />Diversidad, que recoge y unifica el conjunto de estrategias y medidas para atender las <br />necesidades educativas de todo el alumnado,  para poder llevarlo a cabo se procederá a la <br />adaptación de tareas y apoyo individualizado <br /><br /><br /><em><strong>- PDC:</strong></em> Plan Digital de Centro o Plan de Detección y Apoyo. El Plan Digital de Centro se centra en <br />la integración de tecnologías en la educación, buscando mejorar la enseñanza y el aprendizaje <br />mediante el uso de recursos digitales. Por otro lado, el Plan de Detección y Apoyo se enfoca en <br />identificar las necesidades educativas de los alumnos y ofrecerles el apoyo necesario para su <br />desarrollo integral, para poder llevarlo a cabo se procederá a la simplificación de contenidos, <br />si es necesario . </pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775723060393-fx2i14aep","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre><em><strong>- PLEI</strong></em>: Plan de Lectura, Escritura e Investigación. Este programa se centra en la mejora de las <br />habilidades de lectura y comprensión de textos, la expresión escrita y oral, y el uso de la lectura <br />y la escritura como momentos de disfrute, cosa que se espera conseguir mediante la lectura de <br />documentación técnica, necesaria para el buen desarrollo de la situación de aprendizaje.<br /><br /><br /><em><strong>- PAD: </strong></em>Plan de Actuación Digital que guía a los centros en su transformación digital. <br />Este plan define líneas de actuación realistas y consensuadas para mejorar la calidad de enseñanza y <br />fomentar herramientas digitales que se ajusten a diferentes metodologías didácticas. <br />En el contexto de la atención a la diversidad, el PAD puede referirse a un Plan de Atención a la <br />Diversidad, que recoge y unifica el conjunto de estrategias y medidas para atender las <br />necesidades educativas de todo el alumnado,  para poder llevarlo a cabo se procederá a la <br />adaptación de tareas y apoyo individualizado <br /><br /><br /><em><strong>- PDC:</strong></em> Plan Digital de Centro o Plan de Detección y Apoyo. El Plan Digital de Centro se centra en <br />la integración de tecnologías en la educación, buscando mejorar la enseñanza y el aprendizaje <br />mediante el uso de recursos digitales. Por otro lado, el Plan de Detección y Apoyo se enfoca en <br />identificar las necesidades educativas de los alumnos y ofrecerles el apoyo necesario para su <br />desarrollo integral, para poder llevarlo a cabo se procederá a la simplificación de contenidos, <br />si es necesario . </pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr9-j1bj4i4yc</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr9-j1bj4i4yc</odePageId>
+      <odeBlockId>block-1775723583904-gdejz0yct</odeBlockId>
+      <blockName></blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr9-j1bj4i4yc</odePageId>
+          <odeBlockId>block-1775723583904-gdejz0yct</odeBlockId>
+          <odeIdeviceId>idevice-1775723583902-g8wsbptj7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <pre>No se contemplan actividades complementarias y extraescolares en esta situación <br />de aprendizaje.</pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775723583902-g8wsbptj7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<pre>No se contemplan actividades complementarias y extraescolares en esta situación <br />de aprendizaje.</pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrbvqr9-g377k061k</odePageId>
+  <odeParentPageId>page-mnrbvqr1-cxxnoamqd</odeParentPageId>
+  <pageName>6. Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrbvqr9-g377k061k</odePageId>
+      <odeBlockId>block-1775723741232-zbsfehcoi</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrbvqr9-g377k061k</odePageId>
+          <odeBlockId>block-1775723741232-zbsfehcoi</odeBlockId>
+          <odeIdeviceId>idevice-1775723741230-xl7q2l1vx</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Situación de aprendizaje _ Instalaciones de Radiocomunicaciones</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de aprendizaje en la que el alumnado diseñará una antena de radiocomunicaciones para el módulo Instalaciones de Radiocomunicaciones de primero del ciclo de GM de Instalaciones de telecomunicaciones.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">María Luz Meré Villaverde</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
